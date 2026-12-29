@@ -1,0 +1,10 @@
+# User progress exports
+kotori-????-??-??.json
+
+# Local builds and environment settings
+node_modules/
+.openai/
+.env
+.env.*
+.DS_Store
+Thumbs.db
